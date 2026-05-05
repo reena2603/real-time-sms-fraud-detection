@@ -12,8 +12,8 @@ The project consists of two main components:
 
 ## Repository structure
 real-time-sms-fraud-detection/
-├── backend/        # FastAPI classification service
-├── frontend/       # Android SMS client
+├── real-time-fraud-detetction/        # FastAPI classification service
+├── ReenawareSecurity/       # Android SMS client
 └── README.md      
 
 Each subfolder contains its own README with detailed setup instructions.
